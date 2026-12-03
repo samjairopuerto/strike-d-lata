@@ -4,7 +4,6 @@
     <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-f5c542?style=for-the-badge" alt="Play Strike D Lata">
   </a>
 </p>
-# Strike D' Lata: Sigaw ng Sakuna
 
 > **SIGAW NG SAKUNA** · *Tumbahin ang lata, iligtas ang laro!*
 
@@ -69,6 +68,7 @@ Jun-Jun (Striker) · Nene (Sprinter) · Boyet (Tactician) · Taba (Heavy). Each 
 ## What's new
 
 ### Latest update
+- **Arduino controller (optional).** Plug in an Arduino UNO running `arduino/strikedlata_controller/strikedlata_controller.ino` (joystick, THROW/CANCEL/SKILL/PAUSE/ENTER buttons, 3 life LEDs, active buzzer), open the game in desktop Chrome/Edge (or Android Chrome with OTG) and click 'Connect Arduino controller'. The joystick and buttons drive the game and menus; the LEDs show lives and the buzzer beeps on throws, hits, pogs, warnings, clear and fail. Wiring and setup are in `StrikeDLata_Arduino_Guide.pdf`.
 - **Playable on phones and tablets.** On touch screens the game shows a joystick (move and aim angle), THROW, SKILL and CANCEL buttons, tap-to-continue on briefings, a name prompt for new players, and a 'rotate your phone' notice in portrait. Quality is lowered automatically on touch devices. The static build in `web/` is fully self-contained (fonts and three.js inlined), so it can be hosted on GitHub Pages.
 
 #### Hosting on GitHub Pages and making the QR code
